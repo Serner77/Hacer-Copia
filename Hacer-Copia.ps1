@@ -195,7 +195,8 @@ if($Configuracion){
             exit 1
         }
 
-        # El mismo valor del atributo carpeta aparece repetido en varias líneas del fichero        if($carpetasVistas.Contains($carpeta)){
+        # El mismo valor del atributo carpeta aparece repetido en varias líneas del fichero
+        if($carpetasVistas.Contains($carpeta)){
            Write-Host "Error CSV (Línea $linea): No puede haber un mismo valor del atributo carpeta repetido"
            exit 1
         }
